@@ -1,0 +1,17 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# IDE
+.idea/
+*.iml
+*.log
+
+# OS
+.DS_Store
+
+# Application properties
+application.properties
